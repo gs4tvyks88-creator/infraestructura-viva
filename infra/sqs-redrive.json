@@ -1,0 +1,4 @@
+{
+  "deadLetterTargetArn": "arn:aws:sqs:us-east-1:ACCOUNT_ID:acme-procesamiento-dlq",
+  "maxReceiveCount": "5"
+}
